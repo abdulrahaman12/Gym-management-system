@@ -8,8 +8,7 @@ export default function GymLayout({
   return (
     <section className="p-6">
       <div className="flex min-h-screen">
-        
-        <aside className="mr-6 p-7 rounded shadow w-[350px] bg-[#454948] text-white">
+        <aside className="mr-6 p-7 rounded shadow w-[350px] h-[] bg-black text-white">
           <img
             src="/gym_pf.png"
             alt="Gym"

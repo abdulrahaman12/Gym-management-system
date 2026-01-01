@@ -1,11 +1,9 @@
-import Link from 'next/link'
+import React from 'react'
 
-const GymTrainingPage = () => {
+const page = () => {
     return (
-        <div>
-
-        </div>
+        <div>page</div>
     )
 }
 
-export default GymTrainingPage
+export default page
